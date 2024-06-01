@@ -7,7 +7,7 @@ $$\mathbf{B} = \text{diag}(a_1, \ldots, a_n) + \text{diag}_{+1}(b_1, \ldots, b_{
 $$\mathbf{B} = \mathbf{U} \Sigma \mathbf{V}^*$$
 
 
-$$(\mathbf{U}^* \mathbf{U} = \mathbf{V}^* \mathbf{V} = \mathbf{I}\) ,  \(\Sigma = \text{diag}(\sigma_1, \ldots, \sigma_n)\) with \(\sigma_1 \leq \cdots \leq \sigma_n\).$$
+$$\mathbf{U}^* \mathbf{U} = \mathbf{V}^* \mathbf{V} = \mathbf{I}\ ,  \\Sigma = \text{diag}\sigma_1, \ldots, \sigma_n)\  \\sigma_1 \leq \cdots \leq \sigma_n\.$$
 
 Далее встаёт вопрос: а как привести свести решение $BSVD$ К ($TSEP$), чтобы его обработал $MR^3$?
 Существуют 2 простых способа, однако доказано (см. диссертацию), что они не годятся для BSVD. Как раз один из них мы и имплементируем, доказав его непригодность.

@@ -10,7 +10,7 @@ $$\mathbf{U}^* \mathbf{U} = \mathbf{V}^* \mathbf{V} = \mathbf{I}\ ,  \\Sigma = \
 
 Далее встаёт вопрос: а как привести свести решение $BSVD$ К ($TSEP$), чтобы его обработал $MR^3$?
 Существуют 2 простых способа, однако доказано (см. диссертацию), что они не годятся для BSVD. Как раз один из них мы и имплементируем, доказав его непригодность.
-$$\mathbf{B}^* \mathbf{B} = diag(a_1^2, a_2^2 + b_1^2, \ldots, a_n^2 + b_{n-1}^2) + diag_{\pm 1}(a_1 b_1, \ldots, a_{n-1} b_{n-1}) $$
+
 ### Нормальные уравнения
 Зададим 2 уравнения:
 $$\mathbf{BB}^* = \mathbf{U} \Sigma^2 \mathbf{U}^* \quad , \quad \mathbf{B}^* \mathbf{B} = \mathbf{V} \Sigma^2 \mathbf{V}^*$$
@@ -18,6 +18,7 @@ $$\mathbf{BB}^* = \mathbf{U} \Sigma^2 \mathbf{U}^* \quad , \quad \mathbf{B}^* \m
 
 $$\mathbf{B}\mathbf{B}^* = diag(a_1^2 + b_1^2, \ldots, a_{n-1}^2 + b_{n-1}^2, a_n^2)  + diag_{\pm 1}(a_2 b_1, \ldots, a_n b_{n-1}) $$
 
+$$\mathbf{B}^* \mathbf{B} = diag(a_1^2, a_2^2 + b_1^2, \ldots, a_n^2 + b_{n-1}^2) + diag_{\pm 1}(a_1 b_1, \ldots, a_{n-1} b_{n-1}) $$
 
 
 

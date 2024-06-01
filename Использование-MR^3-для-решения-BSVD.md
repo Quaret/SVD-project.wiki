@@ -6,11 +6,19 @@ $$\mathbf{B} = diag(a_1, \ldots, a_n) + diag_{+1}(b_1, \ldots, b_{n-1}).$$
 
 $$\mathbf{B} = \mathbf{U} \Sigma \mathbf{V}^*$$
 
-
 $$\mathbf{U}^* \mathbf{U} = \mathbf{V}^* \mathbf{V} = \mathbf{I}\ ,  \\Sigma = \text{diag}(\sigma_1, \ldots, \sigma_n)\  \\sigma_1 \leq \cdots \leq \sigma_n\.$$
 
 Далее встаёт вопрос: а как привести свести решение $BSVD$ К ($TSEP$), чтобы его обработал $MR^3$?
 Существуют 2 простых способа, однако доказано (см. диссертацию), что они не годятся для BSVD. Как раз один из них мы и имплементируем, доказав его непригодность.
 ### Нормальные уравнения
+Зададим 2 уравнения:
 $$\mathbf{BB}^* = \mathbf{U} \Sigma^2 \mathbf{U}^* \quad , \quad \mathbf{B}^* \mathbf{B} = \mathbf{V} \Sigma^2 \mathbf{V}^*$$
+Обе получившиеся матрицы являются тридиагональными.
+
+$$\mathbf{B}\mathbf{B}^* &= \diag(a_1^2 + b_1^2, \ldots, a_{n-1}^2 + b_{n-1}^2, a_n^2) \\
+& \quad + \diag_{\pm 1}(a_2 b_1, \ldots, a_n b_{n-1}), \\$$
+$$\mathbf{B}^* \mathbf{B} &= \diag(a_1^2, a_2^2 + b_1^2, \ldots, a_n^2 + b_{n-1}^2) \\
+& \quad + \diag_{\pm 1}(a_1 b_1, \ldots, a_{n-1} b_{n-1}).$$
+
+
 

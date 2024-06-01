@@ -16,8 +16,7 @@ $$\mathbf{BB}^* = \mathbf{U} \Sigma^2 \mathbf{U}^* \quad , \quad \mathbf{B}^* \m
 Обе получившиеся матрицы являются тридиагональными.
 
 $$\mathbf{B}\mathbf{B}^* &= \diag(a_1^2 + b_1^2, \ldots, a_{n-1}^2 + b_{n-1}^2, a_n^2)  \quad + \diag_{\pm 1}(a_2 b_1, \ldots, a_n b_{n-1}) $$
-$$\mathbf{B}^* \mathbf{B} &= \diag(a_1^2, a_2^2 + b_1^2, \ldots, a_n^2 + b_{n-1}^2) \\
-& \quad + \diag_{\pm 1}(a_1 b_1, \ldots, a_{n-1} b_{n-1}).$$
+$$\mathbf{B}^* \mathbf{B} &= \diag(a_1^2, a_2^2 + b_1^2, \ldots, a_n^2 + b_{n-1}^2) \quad + \diag_{\pm 1}(a_1 b_1, \ldots, a_{n-1} b_{n-1}) $$
 
 
 
